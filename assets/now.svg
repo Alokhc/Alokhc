@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Now building: Mario Gaming Café">
+<defs><linearGradient id="scan" x1="0" x2="1"><stop offset="0" stop-color="#ff2b1f" stop-opacity="0"/><stop offset=".5" stop-color="#ff2b1f" stop-opacity=".9"/><stop offset="1" stop-color="#ff2b1f" stop-opacity="0"/></linearGradient>
+<clipPath id="bar"><rect x="32" y="90" width="1136" height="3" rx="1.5"/></clipPath></defs>
+<style>
+  .d{animation:blink 1.4s ease-in-out infinite} @keyframes blink{50%{opacity:.2}}
+  .s{animation:scan 2.6s ease-in-out infinite} @keyframes scan{from{transform:translateX(-300px)}to{transform:translateX(1200px)}}
+</style>
+<rect width="1200" height="120" rx="14" fill="#0b0606" stroke="#ff2b1f" stroke-opacity=".28"/>
+<circle class="d" cx="40" cy="34" r="5" fill="#ff2b1f"/>
+<text x="56" y="39" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" letter-spacing="3" fill="#ff2b1f">NOW BUILDING</text>
+<text x="32" y="74" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="800" font-size="28" fill="#f2eee8">Mario Gaming Café</text>
+<text x="1168" y="74" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#8b8682">manager dashboard · PC clients · PS5 sessions</text>
+<rect x="32" y="90" width="1136" height="3" rx="1.5" fill="#ffffff" fill-opacity=".08"/>
+<g clip-path="url(#bar)"><rect class="s" x="0" y="90" width="300" height="3" fill="url(#scan)"/></g>
+</svg>

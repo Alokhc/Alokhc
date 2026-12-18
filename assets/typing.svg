@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="building APEX, a voice-driven desktop assistant; shipping Mario Gaming Café, one fix at a time; reading about quantum physics and neural nets; writing code for five years, still curious">
+<style>
+  .ln{opacity:0;animation:show 18.0s linear infinite}
+  @keyframes show{0%{opacity:1}24.990%{opacity:1}25.000%,100%{opacity:0}}
+  .cov{transform-box:fill-box;transform-origin:right center;animation:type 18.0s infinite}
+  @keyframes type{0%{transform:scaleX(1);animation-timing-function:steps(48)}11.250%{transform:scaleX(0)}21.250%{transform:scaleX(0);animation-timing-function:steps(24)}24.950%,100%{transform:scaleX(1)}}
+  .cur{animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+</style>
+<rect width="1200" height="64" rx="14" fill="#0b0606" stroke="#ff2b1f" stroke-opacity=".22"/>
+<text x="32" y="40" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="20" fill="#ff2b1f">&gt;_</text>
+<g class="ln" style="animation-delay:0.0s"><text x="74" y="40" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="20" fill="#f2eee8">building APEX, a voice-driven desktop assistant</text>
+<rect class="cov" x="70" y="14" width="1100" height="38" fill="#0b0606" style="animation-delay:0.0s"/></g><g class="ln" style="animation-delay:4.5s"><text x="74" y="40" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="20" fill="#f2eee8">shipping Mario Gaming Café, one fix at a time</text>
+<rect class="cov" x="70" y="14" width="1100" height="38" fill="#0b0606" style="animation-delay:4.5s"/></g><g class="ln" style="animation-delay:9.0s"><text x="74" y="40" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="20" fill="#f2eee8">reading about quantum physics and neural nets</text>
+<rect class="cov" x="70" y="14" width="1100" height="38" fill="#0b0606" style="animation-delay:9.0s"/></g><g class="ln" style="animation-delay:13.5s"><text x="74" y="40" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="20" fill="#f2eee8">writing code for five years, still curious</text>
+<rect class="cov" x="70" y="14" width="1100" height="38" fill="#0b0606" style="animation-delay:13.5s"/></g>
+<rect class="cur" x="1160" y="22" width="10" height="22" fill="#ff2b1f"/>
+</svg>

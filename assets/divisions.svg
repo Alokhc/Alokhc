@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Three divisions: Web, Systems, AI/ML">
+<style>
+  .card{opacity:0;animation:in .9s cubic-bezier(.2,.9,.2,1) forwards}
+  @keyframes in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  .pl{stroke-dasharray:30 400;stroke-dashoffset:430;animation:run 2.8s linear infinite}
+  @keyframes run{to{stroke-dashoffset:0}}
+  .led{animation:blink 1.4s ease-in-out infinite}
+  @keyframes blink{50%{opacity:.25}}
+</style>
+<g class="card" style="animation-delay:0.0s">
+<rect x="2" y="2" width="372" height="246" rx="16" fill="#0b0606" stroke="#ff2b1f" stroke-opacity=".22"/>
+<text x="26" y="40" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" letter-spacing="2" fill="#ff2b1f">01 / DIVISION</text>
+<text x="26" y="86" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="800" font-size="34" fill="#f2eee8">WEB</text>
+<text x="26" y="112" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#8b8682">Interfaces that feel alive</text>
+<text x="26" y="146" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13.5" fill="#cfc8c1">▸ Next.js · React</text><text x="26" y="170" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13.5" fill="#cfc8c1">▸ Three.js · GSAP</text><text x="26" y="194" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13.5" fill="#cfc8c1">▸ Postgres · Vercel</text>
+<path d="M26 224 h141 l12 -12 h134" fill="none" stroke="#ff2b1f" stroke-opacity=".2" stroke-width="2"/>
+<path class="pl" d="M26 224 h141 l12 -12 h134" fill="none" stroke="#ff6a50" stroke-width="3" stroke-linecap="round" style="animation-delay:0.0s"/>
+<circle cx="352" cy="212" r="5" fill="#ff2b1f" class="led" style="animation-delay:0.0s"/>
+</g><g class="card" style="animation-delay:0.18s">
+<rect x="412" y="2" width="372" height="246" rx="16" fill="#0b0606" stroke="#ff2b1f" stroke-opacity=".22"/>
+<text x="436" y="40" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" letter-spacing="2" fill="#ff2b1f">02 / DIVISION</text>
+<text x="436" y="86" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="800" font-size="34" fill="#f2eee8">SYSTEMS</text>
+<text x="436" y="112" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#8b8682">Close to the metal</text>
+<text x="436" y="146" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13.5" fill="#cfc8c1">▸ Systems programming</text><text x="436" y="170" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13.5" fill="#cfc8c1">▸ Performance &amp; internals</text><text x="436" y="194" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13.5" fill="#cfc8c1">▸ Tools that run fast</text>
+<path d="M436 224 h141 l12 -12 h134" fill="none" stroke="#ff2b1f" stroke-opacity=".2" stroke-width="2"/>
+<path class="pl" d="M436 224 h141 l12 -12 h134" fill="none" stroke="#ff6a50" stroke-width="3" stroke-linecap="round" style="animation-delay:0.9s"/>
+<circle cx="762" cy="212" r="5" fill="#ff2b1f" class="led" style="animation-delay:0.5s"/>
+</g><g class="card" style="animation-delay:0.36s">
+<rect x="822" y="2" width="372" height="246" rx="16" fill="#0b0606" stroke="#ff2b1f" stroke-opacity=".22"/>
+<text x="846" y="40" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13" letter-spacing="2" fill="#ff2b1f">03 / DIVISION</text>
+<text x="846" y="86" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-weight="800" font-size="34" fill="#f2eee8">AI / ML</text>
+<text x="846" y="112" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#8b8682">Models that do things</text>
+<text x="846" y="146" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13.5" fill="#cfc8c1">▸ Deep learning</text><text x="846" y="170" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13.5" fill="#cfc8c1">▸ Neural networks</text><text x="846" y="194" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="13.5" fill="#cfc8c1">▸ Local LLM agents</text>
+<path d="M846 224 h141 l12 -12 h134" fill="none" stroke="#ff2b1f" stroke-opacity=".2" stroke-width="2"/>
+<path class="pl" d="M846 224 h141 l12 -12 h134" fill="none" stroke="#ff6a50" stroke-width="3" stroke-linecap="round" style="animation-delay:1.8s"/>
+<circle cx="1172" cy="212" r="5" fill="#ff2b1f" class="led" style="animation-delay:1.0s"/>
+</g>
+</svg>
